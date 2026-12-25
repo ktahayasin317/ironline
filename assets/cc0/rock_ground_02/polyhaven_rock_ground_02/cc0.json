@@ -1,0 +1,33 @@
+{
+  "id": "polyhaven:rock_ground_02",
+  "title": "Rock Ground 02",
+  "creator": "Rob Tuytel",
+  "landingUrl": "https://polyhaven.com/a/rock_ground_02",
+  "provider": "polyhaven",
+  "origin": "polyhaven",
+  "license": {
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "method": "whole-library-cc0",
+    "source": "https://polyhaven.com/license",
+    "declaredBy": "library"
+  },
+  "servedBy": "Powered by Poly Haven (https://polyhaven.com)",
+  "checkedAt": "2026-12-20T10:26:38.335Z",
+  "files": [
+    {
+      "label": "Diffuse / 2k / jpg",
+      "path": "rock_ground_02_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_ground_02/rock_ground_02_diff_2k.jpg",
+      "bytes": 3469687,
+      "sha256": "c8d35e03a2d2b2dfb39d686e44e45b9ceff3bdc5e9ed9e82393997b1d2a48880"
+    },
+    {
+      "label": "nor_gl / 2k / jpg",
+      "path": "rock_ground_02_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_ground_02/rock_ground_02_nor_gl_2k.jpg",
+      "bytes": 5566160,
+      "sha256": "661b107c1abcd82c7447f8c49238b504f02e8d12aa0406c029410f8073f12ba5"
+    }
+  ]
+}

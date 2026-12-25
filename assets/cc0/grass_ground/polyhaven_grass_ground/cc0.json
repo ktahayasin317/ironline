@@ -1,0 +1,33 @@
+{
+  "id": "polyhaven:grass_ground",
+  "title": "Grass Ground",
+  "creator": "Charlotte Baglioni",
+  "landingUrl": "https://polyhaven.com/a/grass_ground",
+  "provider": "polyhaven",
+  "origin": "polyhaven",
+  "license": {
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "method": "whole-library-cc0",
+    "source": "https://polyhaven.com/license",
+    "declaredBy": "library"
+  },
+  "servedBy": "Powered by Poly Haven (https://polyhaven.com)",
+  "checkedAt": "2026-12-20T10:26:37.587Z",
+  "files": [
+    {
+      "label": "Diffuse / 2k / jpg",
+      "path": "grass_ground_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+      "bytes": 3787330,
+      "sha256": "4272bddc71a7fa659d1deeb13a9df8c42e68a5ac8cde7523187e4a081e028258"
+    },
+    {
+      "label": "nor_gl / 2k / jpg",
+      "path": "grass_ground_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_gl_2k.jpg",
+      "bytes": 5968024,
+      "sha256": "effa95c06af273c974476d9a74a234668a1c9292f60fffb4fa40348d638ee7f3"
+    }
+  ]
+}

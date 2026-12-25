@@ -1,0 +1,26 @@
+{
+  "id": "polyhaven:rocky_ridge_puresky",
+  "title": "Rocky Ridge (Pure Sky)",
+  "creator": "Greg Zaal, Jarod Guest",
+  "landingUrl": "https://polyhaven.com/a/rocky_ridge_puresky",
+  "provider": "polyhaven",
+  "origin": "polyhaven",
+  "license": {
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "method": "whole-library-cc0",
+    "source": "https://polyhaven.com/license",
+    "declaredBy": "library"
+  },
+  "servedBy": "Powered by Poly Haven (https://polyhaven.com)",
+  "checkedAt": "2026-12-20T10:26:37.839Z",
+  "files": [
+    {
+      "label": "hdri / 2k / hdr",
+      "path": "rocky_ridge_puresky_2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rocky_ridge_puresky_2k.hdr",
+      "bytes": 4909490,
+      "sha256": "2d63359faefb2b20db02b8f03bd9642194dc777fa481ce12e8fd26cd41bb7b40"
+    }
+  ]
+}

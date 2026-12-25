@@ -1,0 +1,72 @@
+; Engine configuration file.
+; It is best edited using the editor UI and not directly.
+config_version=5
+
+[application]
+
+config/name="IRONLINE"
+config/description="Original squad-based combined-arms tactical FPS with LAN/Radmin VPN multiplayer."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+boot_splash/bg_color=Color(0.0196078, 0.0352941, 0.0470588, 1)
+boot_splash/show_image=false
+boot_splash/fullsize=false
+config/version="1.0.0"
+
+[audio]
+
+driver/mix_rate=44100
+default_bus_layout=""
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
+theme/default_theme_scale=1.0
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+pointing/emulate_mouse_from_touch=false
+
+[layer_names]
+
+3d_physics/layer_1="World"
+3d_physics/layer_2="Actors"
+3d_physics/layer_3="Vehicles"
+3d_physics/layer_4="Interactables"
+
+[network]
+
+limits/debugger_stdout_max_lines=5000
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/default_gravity=18.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.0196078, 0.0352941, 0.0470588, 1)
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+textures/vram_compression/import_s3tc_bptc=true
+
+[debug]
+
+gdscript/warnings/untyped_declaration=0
+gdscript/warnings/inferred_declaration=0

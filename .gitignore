@@ -1,0 +1,15 @@
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+*.jks
+
+# Gecici dosyalar
+*.log
+.DS_Store
+Thumbs.db
+
+# Godot
+.godot/
+build/
